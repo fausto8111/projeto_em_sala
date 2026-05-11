@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<header class="header-page">
+    <div class="container header-container">
+        <h1>F.F Films <i class="bi bi-film"></i></h1>
+        <nav>
+            <ul class="header-menu">
+                <li><a href="index.html" class="item-menu">Home</a></li>
+                <li><a href="loja.html" class="item-menu">Store</a></li>
+                <li><a href="suporte.html" class="item-menu">Support</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <h2>The only <span style="color: var(--primary)">site</span> where you can watch all the F.F films</h2>
+        <p>All catalogue since their first projects until their latest movie.</p>
+    </div>
+
+<!--<section class="hero">
+    <div class="container">
+        <h2>The only <span style="color: var(--primary)">site</span>where you can watch all the F.F films</h2>
+        <p> All catalogue since their first projects until they latest movie.</p>
+    </div>
+    <video class="video" autoplay muted loop playsinline>
+        <source>
+    </video>
+</section> -->
+
+
+<section class="films" id="filmes">
+    <div class="container">
+        <h2 style="margin-bottom: 30px;"> Their most loved ones</h2>
+        <div class="grid-cards">
+            
+            <div class="card">
+                <img src="./imgs/Profondo rosso img.webp" alt="Profondo Rosso">
+                <div class="card-movies-info">
+                    <h3>Profondo Rosso</h3>
+                    <p>Genre: Giallo || Horror</p>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <img src="./imgs/for a few dollars more.jpg" alt="Por uns Dólares a Mais">
+                <div class="card-movies-info">
+                    <h3>For A Few Dollars More</h3>
+                    <p>Genre: Western || Action</p>
+                </div>
+            </div>
+
+           
+            <div class="card">
+                <img src="./imgs/the shining.jpg" alt="O Iluminado">
+                <div class="card-movies-info">
+                    <h3>The Shining</h3>
+                    <p>Genre: Psychological Horror</p>
+                </div>
+            </div>
+
+            
+            <div class="card">
+                <img src="./imgs/bons companheiros.webp" alt="Os Bons Companheiros">
+                <div class="card-movies-info">
+                    <h3>Goodfellas</h3>
+                    <p>Genre: Crime || Drama</p>
+                </div>
+            </div>
+
+            
+            <div class="card">
+                <img src="./imgs/2001.jpg" alt="2001: Uma Odisseia no Espaço">
+                <div class="card-movies-info">
+                    <h3>2001: A Space Odissey </h3>
+                    <p>Genre: Sci-Fi || Mystery</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<section class="newsletter">
+    <div class="container" style="text-align: center; padding: 80px 0;">
+        <h2>Do you want to know when something new arrives?</h2>
+        <!-- ÁREA ALTERADA: ID do form corrigido para o JS -->
+        <form class="newsletter-form" id="form-newsletter">
+            <input type="email" id="email-input" placeholder="your email" required>
+            <button type="submit">Join</button>
+        </form>
+    </div>
+</section>
+<nav>
+    <ul class="header-menu">
+        <li> <a href="index.html" class="item-menu"> Home</a></li>
+        <li> <a href="./loja.html" class="item-menu"> Store</a></li>
+        <li> <a href="./Suporte.html" class="item-menu"> Support</a></li>
+    </ul>
+</nav>
+
+<form class="contact-form">
+    <label> Type your name</label>
+    <input type="text" placeholder="Ex: mattheusinho" required>
+    <label> Write a message for us</label>
+    <textarea placeholder="How can we help you?" rows="5" required></textarea>
+    <button type="submit">Send</button>
+</form>
+
+<footer class="footer">
+    <div class="container" style="display: flex; justify-content: space-between; padding: 60px 0; border-top: 1px solid var(--gold);">
+        <div class="footer-brand">
+            <h2>F.F Films</h2>
+            <p>Where the biggest movies live</p>
+        </div>
+        <div class="footer-social">
+    <h4>Our socials</h4>
+    <a href="https://www.instagram.com/dani_faus_" target="_blank" class="social-link">
+        <i class="bi bi-instagram"></i> 
+    </a>
+</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
